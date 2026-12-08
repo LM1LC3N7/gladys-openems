@@ -9,6 +9,8 @@ cloud: the FENECON portal is never contacted.
 **Never tested with a real device**: built from the API as the Home Assistant
 integration ha_openems uses it. Your feedback is welcome.
 
+FENECON and its logo are trademarks of FENECON GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by FENECON GmbH nor by the OpenEMS Association e.V.
+
 ## What you get
 
 One device per Edge, named after its host name (e.g. `OpenEMS fems12345`):

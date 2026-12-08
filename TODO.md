@@ -40,6 +40,8 @@
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official FENECON logo (white mark, webp converted to png) from the header of https://www.fenecon.de/; no logo rule (https://www.fenecon.de/impressum has a general copyright clause); FENECON GmbH read in that Impressum. OpenEMS (open source project, no separate service logo used) is only named in the non-affiliation sentence.
+
 - **Versions**: 0.1.0 set once by hand when leaving the template (package,
   lock file, manifest, image tag `ghcr.io/lm1lc3n7/gladys-openems:0.1.0`),
   as for the sibling integrations; the Release workflow owns them from now on.

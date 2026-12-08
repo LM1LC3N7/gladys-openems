@@ -10,6 +10,8 @@ cloud : le portail FENECON n'est jamais contacté.
 que l'utilise l'intégration Home Assistant ha_openems. Vos retours sont les
 bienvenus.
 
+FENECON et son logo sont des marques de FENECON GmbH. Cette intégration est non officielle, sans lien avec FENECON GmbH ni avec l'association OpenEMS Association e.V., et non approuvée par eux.
+
 ## Ce que vous obtenez
 
 Un appareil par Edge, nommé d'après son nom d'hôte (ex. `OpenEMS fems12345`) :

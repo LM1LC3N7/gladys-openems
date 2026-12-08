@@ -235,3 +235,7 @@ COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
 IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
+
+## Trademarks
+
+FENECON and its logo are trademarks of FENECON GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by FENECON GmbH nor by the OpenEMS Association e.V.

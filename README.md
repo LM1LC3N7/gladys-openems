@@ -19,6 +19,8 @@ affiliated with FENECON nor the OpenEMS Association.
 
 User guide: [English](docs/en.md) · [Français](docs/fr.md).
 
+FENECON and its logo are trademarks of FENECON GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by FENECON GmbH nor by the OpenEMS Association e.V.
+
 ## Development
 
 ```bash
